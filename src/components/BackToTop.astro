@@ -1,0 +1,25 @@
+---
+---
+
+<button class="back-to-top" aria-label="Back to top">
+  <svg class="back-to-top-ring" viewBox="0 0 48 48" aria-hidden="true">
+    <circle class="ring-track" cx="24" cy="24" r="21"/>
+    <circle class="ring-progress" cx="24" cy="24" r="21"/>
+  </svg>
+  <svg class="back-to-top-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+  const backToTop = document.querySelector(".back-to-top");
+  if (backToTop) {
+    const ringProgress = backToTop.querySelector(".ring-progress") as SVGElement | null;
+    const circumference = 2 * Math.PI * 21;
+    const listeners = (window as any).__vinaldScrollProgressListeners as Array<(p: number) => void> | undefined;
+    listeners?.push((progress: number) => {
+      backToTop.classList.toggle("is-visible", window.scrollY > 600);
+      if (ringProgress) ringProgress.style.strokeDashoffset = String(circumference * (1 - progress));
+    });
+    backToTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+    (window as any).__vinaldNotifyScrollProgress?.();
+  }
+</script>

@@ -1,0 +1,212 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import HeroSlider from "../components/HeroSlider.astro";
+---
+
+<BaseLayout
+  title="Vinald: Ideas to Life"
+  description="Vinald is the personal brand of Okiror Samuel Vinald, a computer engineer turning ideas into working software, platforms, and products."
+  activePath="/"
+>
+
+  <section class="hero">
+    <div class="container section-split">
+      <div class="reveal is-visible">
+        <p class="kicker">Vinald, Okiror Samuel Vinald</p>
+        <h1>Turning ideas into <span class="eyebrow-italic">life</span>.</h1>
+        <p class="lede">I'm a computer engineer who designs and builds software: web platforms, mobile apps, automation tools, and the hardware-adjacent systems that connect them, for people who have an idea and need it built properly.</p>
+        <div class="hero-actions">
+          <a href="/about/" class="btn btn-primary">
+            Learn more
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="/projects/" class="btn btn-outline">See my work</a>
+        </div>
+      </div>
+      <div class="reveal is-visible">
+        <HeroSlider />
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container section-split reverse">
+      <div class="reveal">
+        <div class="media" style="--media-ratio: 4/3;">
+          <img class="media-photo" src="/assets/images/workspace-wide.jpg" alt="" loading="lazy" />
+        </div>
+      </div>
+      <div class="reveal">
+        <p class="kicker">Who I am</p>
+        <h2>An engineer who ships.</h2>
+        <p class="flow">Vinald is the personal practice of Okiror Samuel Vinald, a computer engineer who likes taking a rough idea and turning it into something people can actually use, scoped honestly, built carefully, and shipped on time.</p>
+        <div style="margin-top: var(--sp-6);">
+          <a href="/about/" class="btn btn-outline">Learn more about me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-tint">
+    <div class="container" style="display:flex; flex-direction:column; gap: var(--sp-9);">
+      <div class="section-split reveal">
+        <div>
+          <p class="kicker">What I offer</p>
+          <h2>Services</h2>
+          <p>From product design and architecture to building and shipping, I work directly with founders and small teams to turn a scoped idea into working software.</p>
+          <div style="margin-top: var(--sp-6);">
+            <a href="/services/" class="btn btn-primary">Explore services</a>
+          </div>
+        </div>
+        <div class="media" style="--media-ratio: 16/11;">
+          <img class="media-photo" src="/assets/images/services-teaser.jpg" alt="" loading="lazy" />
+        </div>
+      </div>
+
+      <div class="section-split reverse reveal">
+        <div class="media" style="--media-ratio: 16/11;">
+          <img class="media-photo" src="/assets/images/projects-teaser.jpg" alt="" loading="lazy" />
+        </div>
+        <div>
+          <p class="kicker">What I build</p>
+          <h2>Projects</h2>
+          <p>A look at the platforms, apps, and tools I've built, from web products and mobile apps to automation pipelines and connected hardware.</p>
+          <div style="margin-top: var(--sp-6);">
+            <a href="/projects/" class="btn btn-primary">See what I've built</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="stat-band reveal">
+        <div class="section-head center on-dark" style="max-width:620px;">
+          <p class="kicker" style="justify-content:center;">By the numbers</p>
+          <h2>A track record, not just a portfolio.</h2>
+          <p>Every project here was scoped, built, and shipped, not just mocked up.</p>
+        </div>
+        <div class="stat-grid">
+          <div class="stat-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V7a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v14"/><path d="M15 21V11a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v10"/><path d="M8 9v.01M8 13v.01M8 17v.01M18 14v.01M18 17v.01"/><path d="M2 21h20"/></svg>
+            <div class="stat-number"><span data-count="24" data-suffix="+">0</span></div>
+            <p class="stat-label">Projects shipped</p>
+          </div>
+          <div class="stat-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <div class="stat-number"><span data-count="12" data-suffix="+">0</span></div>
+            <p class="stat-label">Clients &amp; collaborators</p>
+          </div>
+          <div class="stat-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg>
+            <div class="stat-number"><span data-count="5">0</span></div>
+            <p class="stat-label">Years of experience</p>
+          </div>
+          <div class="stat-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            <div class="stat-number"><span data-count="10" data-suffix="+">0</span></div>
+            <p class="stat-label">Technologies used</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div style="display:flex; justify-content:space-between; align-items:flex-end; gap: var(--sp-5); flex-wrap:wrap; margin-bottom: var(--sp-7);">
+        <div class="section-head" style="margin-bottom:0;">
+          <p class="kicker">Featured writing</p>
+          <h2 class="mt-0">Latest work &amp; notes</h2>
+        </div>
+        <a href="/resources/" class="btn btn-outline">View all notes</a>
+      </div>
+      <div class="grid-3 reveal-stagger reveal is-visible">
+        <article class="card story-card" style="--i:0;">
+          <div class="media" style="--media-ratio:16/10;">
+            <span class="media-tag">Hardware</span>
+            <img class="media-photo" src="/assets/images/note-iot.jpg" alt="" loading="lazy" />
+          </div>
+          <div class="story-card-body">
+            <time>January 2026</time>
+            <h4>Shipping a connected device: lessons from the IoT build</h4>
+            <p>Notes on bridging firmware, a backend, and a mobile app into one system that stays reliable outside a lab.</p>
+          </div>
+        </article>
+        <article class="card story-card" style="--i:1;">
+          <div class="media" style="--media-ratio:16/10;">
+            <span class="media-tag">Automation</span>
+            <img class="media-photo" src="/assets/images/note-automation.jpg" alt="" loading="lazy" />
+          </div>
+          <div class="story-card-body">
+            <time>December 2025</time>
+            <h4>Where automation actually pays for itself</h4>
+            <p>A look at the repetitive workflows worth automating first, and which ones aren't worth the engineering time.</p>
+          </div>
+        </article>
+        <article class="card story-card" style="--i:2;">
+          <div class="media" style="--media-ratio:16/10;">
+            <span class="media-tag">Product</span>
+            <img class="media-photo" src="/assets/images/note-product.jpg" alt="" loading="lazy" />
+          </div>
+          <div class="story-card-body">
+            <time>November 2025</time>
+            <h4>Scoping a product before writing a line of code</h4>
+            <p>Why the first week of a project is spent on the problem, not the stack, and how that saves months later.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-tint">
+    <div class="container">
+      <div class="section-head center reveal">
+        <p class="kicker" style="justify-content:center;">Tools &amp; technologies</p>
+        <h2>Built with a dependable stack.</h2>
+      </div>
+      <div class="partner-marquee reveal">
+        <div class="partner-track">
+          <span class="partner-badge">JavaScript / TypeScript</span>
+          <span class="partner-badge">React</span>
+          <span class="partner-badge">Node.js</span>
+          <span class="partner-badge">Python</span>
+          <span class="partner-badge">PostgreSQL</span>
+          <span class="partner-badge">Docker</span>
+          <span class="partner-badge">AWS</span>
+          <span class="partner-badge">Flutter</span>
+          <span class="partner-badge">C / Embedded</span>
+          <span class="partner-badge">Git</span>
+          <span class="partner-badge" aria-hidden="true">JavaScript / TypeScript</span>
+          <span class="partner-badge" aria-hidden="true">React</span>
+          <span class="partner-badge" aria-hidden="true">Node.js</span>
+          <span class="partner-badge" aria-hidden="true">Python</span>
+          <span class="partner-badge" aria-hidden="true">PostgreSQL</span>
+          <span class="partner-badge" aria-hidden="true">Docker</span>
+          <span class="partner-badge" aria-hidden="true">AWS</span>
+          <span class="partner-badge" aria-hidden="true">Flutter</span>
+          <span class="partner-badge" aria-hidden="true">C / Embedded</span>
+          <span class="partner-badge" aria-hidden="true">Git</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <div>
+          <p class="kicker">Have an idea?</p>
+          <h2 class="mt-0">Let's build something together.</h2>
+          <p style="margin-top: var(--sp-3); max-width:52ch;">Whether it's a web platform, a mobile app, or a piece of hardware that needs software behind it, I'd like to hear about it.</p>
+        </div>
+        <div class="cta-banner-actions">
+          <a href="/contact/" class="btn btn-primary">Get in touch</a>
+          <a href="/projects/" class="btn btn-outline">See my work</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>
