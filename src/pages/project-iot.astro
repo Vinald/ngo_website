@@ -1,0 +1,155 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Connected Monitoring Device: Vinald"
+  description="A sensor-and-software system that reports live readings to a dashboard and alerts when something needs attention."
+  activePath="/project-iot/"
+>
+
+  <header class="page-header">
+    <div class="container">
+      <a class="back-link" href="/projects/"><span aria-hidden="true">&larr;</span> All projects</a>
+      <p class="kicker" style="color:var(--color-gold-400);">Connected hardware</p>
+      <h1>Connected Monitoring Device</h1>
+      <p>A sensor-and-software system that reports live readings to a dashboard and alerts when something needs attention.</p>
+    </div>
+  </header>
+
+  <!-- ===================== OVERVIEW ===================== -->
+  <section class="section">
+    <div class="container section-split reveal">
+      <div>
+        <p class="kicker">How it started</p>
+        <h2>The equipment was fine. Nobody knew when it wasn't.</h2>
+        <p class="flow">The client's equipment would occasionally drift out of safe operating range with no warning, and the only way anyone found out was by noticing after the fact, sometimes too late to matter.</p>
+        <p class="flow">We built a small embedded device that reads the relevant sensors continuously, a backend that stores and reports on that data, and a dashboard with alerts, so a problem gets flagged the moment it starts, not after it's already caused damage.</p>
+      </div>
+      <div class="media" style="--media-ratio:4/3;">
+        <img class="media-photo" src="/assets/images/project-iot.jpg" alt="" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== HOW IT WORKS ===================== -->
+  <section class="section bg-tint">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">How it works</p>
+        <h2>From a sensor reading to an alert, in three steps.</h2>
+      </div>
+      <div class="reveal is-visible">
+        <div class="service-row">
+          <span class="service-num">01</span>
+          <div>
+            <h3>The device reads continuously</h3>
+            <p>An embedded microcontroller samples the relevant sensors on a fixed interval, day and night.</p>
+          </div>
+        </div>
+        <div class="service-row">
+          <span class="service-num">02</span>
+          <div>
+            <h3>Readings stream to the backend</h3>
+            <p>Each reading is sent to a backend service that stores it and checks it against safe operating thresholds.</p>
+          </div>
+        </div>
+        <div class="service-row">
+          <span class="service-num">03</span>
+          <div>
+            <h3>An alert goes out immediately</h3>
+            <p>If a reading crosses a threshold, the right person gets notified right away instead of finding out later.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STAT BAND ===================== -->
+  <section class="section">
+    <div class="container">
+      <div class="stat-band reveal">
+        <div class="section-head center on-dark" style="max-width:620px;">
+          <p class="kicker" style="justify-content:center;">By the numbers</p>
+          <h2>Problems caught before they become costly.</h2>
+        </div>
+        <div class="stat-grid">
+          <div class="stat-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7h-9M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></svg>
+            <div class="stat-number"><span data-count="24" data-suffix="/7">0</span></div>
+            <p class="stat-label">Continuous monitoring</p>
+          </div>
+          <div class="stat-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <div class="stat-number"><span data-count="30" data-suffix="s">0</span></div>
+            <p class="stat-label">Average alert latency</p>
+          </div>
+          <div class="stat-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m16 11 2 2 4-4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h11"/></svg>
+            <div class="stat-number"><span data-count="99" data-suffix="%">0</span></div>
+            <p class="stat-label">Device uptime</p>
+          </div>
+          <div class="stat-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 7l-5 7a4 4 0 0 0 8 0l-3-7zM19 7l-5 7a4 4 0 0 0 8 0l-3-7z"/><path d="M5 21h14"/></svg>
+            <div class="stat-number"><span data-count="0">0</span></div>
+            <p class="stat-label">Missed critical alerts since launch</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== OTHER PROJECTS ===================== -->
+  <section class="section bg-tint">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Explore more</p>
+        <h2>Other projects built under Vinald.</h2>
+      </div>
+      <div class="grid-3 reveal-stagger reveal is-visible">
+        <article class="card product-card" data-category="automation" style="--i:0;">
+          <div class="media">
+            <span class="media-tag">Automation</span>
+            <img class="media-photo" src="/assets/images/project-automation.jpg" alt="" loading="lazy" />
+          </div>
+          <h3>Workflow Automation Suite</h3>
+          <p>Scheduled jobs and a dashboard that replaced a manual, spreadsheet-driven process.</p>
+          <a href="/project-automation/" class="btn-ghost">Learn more</a>
+        </article>
+        <article class="card product-card" data-category="mobile" style="--i:1;">
+          <div class="media">
+            <span class="media-tag">Mobile app</span>
+            <img class="media-photo" src="/assets/images/project-mobile.jpg" alt="" loading="lazy" />
+          </div>
+          <h3>Field Service Mobile App</h3>
+          <p>A cross-platform app that lets field teams log visits and sync data offline.</p>
+          <a href="/project-mobile-app/" class="btn-ghost">Learn more</a>
+        </article>
+        <article class="card product-card" data-category="web" style="--i:2;">
+          <div class="media">
+            <span class="media-tag">Web platform</span>
+            <img class="media-photo" src="/assets/images/project-platform.jpg" alt="" loading="lazy" />
+          </div>
+          <h3>Operations Web Platform</h3>
+          <p>A full-stack platform for managing customers, inventory, and reporting.</p>
+          <a href="/project-platform/" class="btn-ghost">Learn more</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <div>
+          <p class="kicker">Have hardware that needs software?</p>
+          <h2 class="mt-0">Let's connect it to something useful.</h2>
+        </div>
+        <div class="cta-banner-actions">
+          <a href="/contact/" class="btn btn-primary">Start a conversation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>

@@ -163,6 +163,16 @@ const { title, description, activePath } = Astro.props;
       }
     });
   });
+
+  document.querySelectorAll(".product-card").forEach((card) => {
+    const primaryLink = card.querySelector(".btn-ghost") as HTMLAnchorElement | null;
+    if (!primaryLink) return;
+    card.classList.add("is-clickable");
+    card.addEventListener("click", (e) => {
+      if ((e.target as HTMLElement).closest("a, button")) return;
+      primaryLink.click();
+    });
+  });
 </script>
 
 </body>
