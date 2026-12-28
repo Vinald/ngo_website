@@ -1,0 +1,103 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ContactForm from "../components/ContactForm.astro";
+---
+
+<BaseLayout
+  title="Contact: Vinald"
+  description="Get in touch with Okiror Samuel Vinald to talk about a web, mobile, automation, or hardware project."
+  activePath="/contact/"
+>
+
+  <header class="page-header">
+    <div class="container">
+      <p class="kicker" style="color:var(--color-gold-400);">Contact</p>
+      <h1>Let's build something together.</h1>
+      <p>Whether you have a rough idea or a scoped brief, I'd like to hear about it. Send a message below or reach out directly.</p>
+    </div>
+  </header>
+
+  <section class="section-tight">
+    <div class="container">
+      <div class="quicklinks reveal is-visible">
+        <a href="#contact-form" class="quicklink">
+          <div class="card-icon" style="margin-bottom:0;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m16 11 2 2 4-4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h11"/></svg>
+          </div>
+          <div><h5>Work with me</h5><span>New projects &amp; collaborations</span></div>
+        </a>
+        <a href="#contact-form" class="quicklink">
+          <div class="card-icon" style="margin-bottom:0;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.5.5.8 1 .9 1.5h6.2c.1-.5.4-1 .9-1.5A6 6 0 0 0 12 3Z"/></svg>
+          </div>
+          <div><h5>Pitch an idea</h5><span>Share what you're building</span></div>
+        </a>
+        <a href="/services/" class="quicklink">
+          <div class="card-icon" style="margin-bottom:0;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7h-9M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></svg>
+          </div>
+          <div><h5>Services</h5><span>What I offer</span></div>
+        </a>
+        <a href="/resources/" class="quicklink">
+          <div class="card-icon" style="margin-bottom:0;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <div><h5>Resources</h5><span>Notes &amp; case studies</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact-form">
+    <div class="container section-split">
+      <div class="reveal">
+        <p class="kicker">Talk to me</p>
+        <h2>I'm happy to hear about it.</h2>
+        <p style="margin-bottom: var(--sp-6);">Fill in the form and I'll get back to you within two business days.</p>
+        <ContactForm />
+      </div>
+
+      <div class="reveal">
+        <p class="kicker">Reach me directly</p>
+        <h2>Get in touch</h2>
+        <div class="contact-info-item">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <h5>Based in</h5>
+            <p>Kampala, Uganda</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+          </div>
+          <div>
+            <h5>Call or WhatsApp</h5>
+            <p><a href="tel:+256757684309">+256 757 684 309</a></p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+          </div>
+          <div>
+            <h5>Email</h5>
+            <p><a href="mailto:okiror1vinald@gmail.com">okiror1vinald@gmail.com</a></p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <div>
+            <h5>Typical response time</h5>
+            <p>Within two business days, usually sooner.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>

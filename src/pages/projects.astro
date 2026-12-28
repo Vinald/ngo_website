@@ -1,0 +1,97 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ProductFilterChips from "../components/ProductFilterChips.astro";
+---
+
+<BaseLayout
+  title="Projects: Vinald"
+  description="A look at the web platforms, mobile apps, automation tooling, and connected hardware built under the Vinald name."
+  activePath="/projects/"
+>
+
+  <header class="page-header">
+    <div class="container">
+      <p class="kicker" style="color:var(--color-gold-400);">What I build</p>
+      <h1>Projects</h1>
+      <p>A sample of the kind of work I take on: web platforms, mobile apps, automation tooling, and software that talks to real hardware.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <ProductFilterChips />
+      <div class="grid-2 reveal-stagger reveal is-visible">
+        <article class="card product-card" id="automation" data-category="automation" style="--i:0;">
+          <div class="media">
+            <span class="media-tag">Automation</span>
+            <img class="media-photo" src="/assets/images/project-automation.jpg" alt="" loading="lazy" />
+          </div>
+          <h3>Workflow Automation Suite</h3>
+          <p>A set of tools that replaced a manual, spreadsheet-driven process with scheduled jobs and a simple dashboard.</p>
+          <a href="/project-automation/" class="btn-ghost">Learn more</a>
+        </article>
+
+        <article class="card product-card" id="mobile-app" data-category="mobile" style="--i:1;">
+          <div class="media">
+            <span class="media-tag">Mobile app</span>
+            <img class="media-photo" src="/assets/images/project-mobile.jpg" alt="" loading="lazy" />
+          </div>
+          <h3>Field Service Mobile App</h3>
+          <p>A cross-platform app that lets field teams log visits and sync data even with unreliable connectivity.</p>
+          <a href="/project-mobile-app/" class="btn-ghost">Learn more</a>
+        </article>
+
+        <article class="card product-card" id="platform" data-category="web" style="--i:2;">
+          <div class="media">
+            <span class="media-tag">Web platform</span>
+            <img class="media-photo" src="/assets/images/project-platform.jpg" alt="" loading="lazy" />
+          </div>
+          <h3>Operations Web Platform</h3>
+          <p>A full-stack platform that gives a small team one place to manage customers, inventory, and reporting.</p>
+          <a href="/project-platform/" class="btn-ghost">Learn more</a>
+        </article>
+
+        <article class="card product-card" id="iot" data-category="hardware" style="--i:3;">
+          <div class="media">
+            <span class="media-tag">Connected hardware</span>
+            <img class="media-photo" src="/assets/images/project-iot.jpg" alt="" loading="lazy" />
+          </div>
+          <h3>Connected Monitoring Device</h3>
+          <p>A sensor-and-software system that reports live readings to a dashboard and alerts when something needs attention.</p>
+          <a href="/project-iot/" class="btn-ghost">Learn more</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-dark">
+    <div class="container section-split reveal">
+      <div>
+        <p class="kicker" style="color:var(--color-gold-400);">What's next</p>
+        <h2>Always building something new.</h2>
+        <p>Beyond the projects shown here, I'm usually prototyping something new, whether that's a side project, a tool for a client, or an experiment with a new piece of hardware.</p>
+        <div style="margin-top: var(--sp-6);">
+          <a href="/contact/" class="btn btn-gold">Tell me about your idea</a>
+        </div>
+      </div>
+      <div class="media" style="--media-ratio:4/3;">
+        <img class="media-photo" src="/assets/images/projects-pipeline.jpg" alt="" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <div>
+          <p class="kicker">Have a project idea?</p>
+          <h2 class="mt-0">Let's talk about what you're building.</h2>
+        </div>
+        <div class="cta-banner-actions">
+          <a href="/contact/" class="btn btn-primary">Pitch an idea</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>

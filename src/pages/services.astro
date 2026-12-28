@@ -1,0 +1,118 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Services: Vinald"
+  description="Software services from Vinald: product design, development, and ongoing support for web, mobile, and connected hardware projects."
+  activePath="/services/"
+>
+
+  <header class="page-header">
+    <div class="container">
+      <p class="kicker" style="color:var(--color-gold-400);">What I do</p>
+      <h1>Services</h1>
+      <p>Interlocking services that move a project from a rough idea, to a working prototype, to a product you can rely on day to day.</p>
+    </div>
+  </header>
+
+  <!-- ===================== SERVICE LIST ===================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Core services</p>
+        <h2>Support across the full build.</h2>
+      </div>
+
+      <div class="reveal is-visible">
+        <div class="service-row">
+          <span class="service-num">01</span>
+          <div>
+            <h3>Product Design &amp; Strategy</h3>
+            <p>Scoping the problem, mapping the system, and deciding what to build first, before a line of code gets written.</p>
+          </div>
+          <a href="/contact/" class="btn-ghost">Talk to me</a>
+        </div>
+        <div class="service-row">
+          <span class="service-num">02</span>
+          <div>
+            <h3>Web &amp; Mobile Development</h3>
+            <p>Full-stack web platforms and mobile apps, built to be maintainable, not just demo-ready.</p>
+          </div>
+          <a href="/contact/" class="btn-ghost">Talk to me</a>
+        </div>
+        <div class="service-row">
+          <span class="service-num">03</span>
+          <div>
+            <h3>Automation &amp; Tooling</h3>
+            <p>Scripts, pipelines, and internal tools that take a repetitive manual process off someone's plate.</p>
+          </div>
+          <a href="/contact/" class="btn-ghost">Talk to me</a>
+        </div>
+        <div class="service-row">
+          <span class="service-num">04</span>
+          <div>
+            <h3>Hardware-Connected Software</h3>
+            <p>Software that talks to embedded devices and sensors, drawing on a computer engineering background on both sides of the wire.</p>
+          </div>
+          <a href="/contact/" class="btn-ghost">Talk to me</a>
+        </div>
+        <div class="service-row">
+          <span class="service-num">05</span>
+          <div>
+            <h3>Support &amp; Scaling</h3>
+            <p>Staying on after launch to fix what breaks, add what's missing, and help a product handle real growth.</p>
+          </div>
+          <a href="/contact/" class="btn-ghost">Talk to me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROCESS ===================== -->
+  <section class="section bg-tint">
+    <div class="container">
+      <div class="section-head center reveal">
+        <p class="kicker" style="justify-content:center;">How I work</p>
+        <h2>From idea to shipped product, in four stages.</h2>
+      </div>
+      <div class="grid-4 reveal-stagger reveal is-visible">
+        <div class="card" style="--i:0;">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></div>
+          <h4>Discover</h4>
+          <p>Understand the problem directly from the people who'll use the end result.</p>
+        </div>
+        <div class="card" style="--i:1;">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/></svg></div>
+          <h4>Design</h4>
+          <p>Prototype the core flow and test it before committing to the full build.</p>
+        </div>
+        <div class="card" style="--i:2;">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M23 6 13.5 15.5l-5-5L1 18"/><path d="M17 6h6v6"/></svg></div>
+          <h4>Build</h4>
+          <p>Ship in small increments with monitoring and tests built in from day one.</p>
+        </div>
+        <div class="card" style="--i:3;">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 7l-5 7a4 4 0 0 0 8 0l-3-7zM19 7l-5 7a4 4 0 0 0 8 0l-3-7z"/><path d="M5 21h14"/></svg></div>
+          <h4>Scale</h4>
+          <p>Support real usage and grow the system as demand increases.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <div>
+          <p class="kicker">Let's work together</p>
+          <h2 class="mt-0">Have a project worth building?</h2>
+        </div>
+        <div class="cta-banner-actions">
+          <a href="/contact/" class="btn btn-primary">Start a conversation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>

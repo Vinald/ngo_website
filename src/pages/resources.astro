@@ -1,0 +1,64 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ResourceSearch from "../components/ResourceSearch.astro";
+import Tabs from "../components/Tabs.astro";
+import PubCard from "../components/PubCard.astro";
+
+const allEntries = await getCollection("resources");
+const byKind = (kind: string) =>
+  allEntries.filter((e) => e.data.kind === kind).sort((a, b) => a.data.order - b.data.order);
+
+const panels = [
+  { id: "panel-publications", label: "Notes & Writing", kind: "publications", emptyLabel: "notes" },
+  { id: "panel-reports", label: "Case Studies", kind: "reports", emptyLabel: "case studies" },
+  { id: "panel-newsletters", label: "Updates", kind: "newsletters", emptyLabel: "updates" },
+  { id: "panel-stories", label: "Behind the Build", kind: "stories", emptyLabel: "stories" },
+];
+
+const tabs = panels.map((p) => ({ id: p.id, label: p.label }));
+---
+
+<BaseLayout
+  title="Resources: Vinald"
+  description="Notes, case studies, and project updates from Vinald."
+  activePath="/resources/"
+>
+
+  <header class="page-header">
+    <div class="container">
+      <p class="kicker" style="color:var(--color-gold-400);">Vinald resources</p>
+      <h1>Resources</h1>
+      <p>Notes on how projects got built, case studies from finished work, and the occasional update on what I'm learning.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <ResourceSearch />
+      <Tabs tabs={tabs} />
+
+      {panels.map((panel, i) => (
+        <div id={panel.id} class={`tab-panel${i === 0 ? " is-active" : ""}`}>
+          {byKind(panel.kind).map((entry) => <PubCard entry={entry} />)}
+          <p class="empty-state" hidden>No {panel.emptyLabel} match your search.</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="section bg-tint">
+    <div class="container">
+      <div class="cta-banner reveal" style="background:var(--color-white);">
+        <div>
+          <p class="kicker">Looking for something specific?</p>
+          <h2 class="mt-0">Get in touch directly.</h2>
+        </div>
+        <div class="cta-banner-actions">
+          <a href="/contact/" class="btn btn-primary">Contact me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>
