@@ -1,0 +1,29 @@
+---
+---
+
+<div class="resource-search">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+  <label class="sr-only" for="resource-search-input">Search resources</label>
+  <input type="search" id="resource-search-input" placeholder="Search notes, case studies, updates..." data-resource-search />
+</div>
+
+<script>
+  const resourceSearch = document.querySelector<HTMLInputElement>("[data-resource-search]");
+  if (resourceSearch) {
+    const pubCards = document.querySelectorAll(".pub-card");
+    const panels = document.querySelectorAll(".tab-panel");
+    resourceSearch.addEventListener("input", () => {
+      const query = resourceSearch.value.trim().toLowerCase();
+      pubCards.forEach((card) => {
+        const matches = !query || (card.textContent || "").toLowerCase().includes(query);
+        card.classList.toggle("is-hidden", !matches);
+      });
+      panels.forEach((panel) => {
+        const emptyState = panel.querySelector<HTMLElement>(".empty-state");
+        if (!emptyState) return;
+        const hasVisible = panel.querySelectorAll(".pub-card:not(.is-hidden)").length > 0;
+        emptyState.hidden = hasVisible || !query;
+      });
+    });
+  }
+</script>
