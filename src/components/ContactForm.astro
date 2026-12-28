@@ -4,14 +4,46 @@
 <form class="contact-form" data-prototype novalidate>
   <div class="form-grid">
     <div class="field">
-      <label for="name">Full name <span class="req">*</span></label>
+      <label for="name">
+        Full name <span class="req">*</span>
+      </label>
       <input id="name" type="text" required />
-      <p class="field-error"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg> Please enter your name.</p>
+      <p class="field-error">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          style="width:14px;height:14px;flex-shrink:0;"
+        >
+          <circle cx="12" cy="12" r="10" />
+          <path d="M12 8v4M12 16h.01" />
+        </svg>{" "}
+        Please enter your name.
+      </p>
     </div>
     <div class="field">
-      <label for="email">Email address <span class="req">*</span></label>
+      <label for="email">
+        Email address <span class="req">*</span>
+      </label>
       <input id="email" type="email" required />
-      <p class="field-error"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg> Please enter a valid email address.</p>
+      <p class="field-error">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          style="width:14px;height:14px;flex-shrink:0;"
+        >
+          <circle cx="12" cy="12" r="10" />
+          <path d="M12 8v4M12 16h.01" />
+        </svg>{" "}
+        Please enter a valid email address.
+      </p>
     </div>
     <div class="field">
       <label for="phone">Phone number</label>
@@ -22,7 +54,9 @@
       <input id="org" type="text" />
     </div>
     <div class="field full">
-      <label for="topic">What is your enquiry about? <span class="req">*</span></label>
+      <label for="topic">
+        What is your enquiry about? <span class="req">*</span>
+      </label>
       <select id="topic" required>
         <option value="">Select a topic</option>
         <option>New project</option>
@@ -30,31 +64,77 @@
         <option>Collaboration</option>
         <option>General enquiry</option>
       </select>
-      <p class="field-error"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg> Please choose a topic.</p>
+      <p class="field-error">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          style="width:14px;height:14px;flex-shrink:0;"
+        >
+          <circle cx="12" cy="12" r="10" />
+          <path d="M12 8v4M12 16h.01" />
+        </svg>{" "}
+        Please choose a topic.
+      </p>
     </div>
     <div class="field full">
-      <label for="message">Your message <span class="req">*</span></label>
+      <label for="message">
+        Your message <span class="req">*</span>
+      </label>
       <textarea id="message" required></textarea>
-      <p class="field-error"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;flex-shrink:0;"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg> Please enter a message.</p>
+      <p class="field-error">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          style="width:14px;height:14px;flex-shrink:0;"
+        >
+          <circle cx="12" cy="12" r="10" />
+          <path d="M12 8v4M12 16h.01" />
+        </svg>{" "}
+        Please enter a message.
+      </p>
     </div>
   </div>
   <div style="margin-top: var(--sp-6); display:flex; align-items:center; gap: var(--sp-5);">
-    <button type="submit" class="btn btn-primary">Send message</button>
+    <button type="submit" class="btn btn-primary">
+      Send message
+    </button>
   </div>
 </form>
 <div class="form-success" hidden>
   <div class="card-icon">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m16 11 2 2 4-4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h11"/></svg>
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.75"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    >
+      <path d="m16 11 2 2 4-4" />
+      <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h11" />
+    </svg>
   </div>
   <h3>Message received.</h3>
-  <p>Thanks for reaching out. This is a design prototype, so nothing was actually sent, but in production I'd reply within two business days.</p>
+  <p>
+    Thanks for reaching out. This is a design prototype, so nothing was actually
+    sent, but in production I'd reply within two business days.
+  </p>
 </div>
 
 <script>
   const contactForm = document.querySelector<HTMLFormElement>(".contact-form");
   if (contactForm) {
     const successPanel = document.querySelector<HTMLElement>(".form-success");
-    const requiredFields = contactForm.querySelectorAll<HTMLInputElement>("[required]");
+    const requiredFields =
+      contactForm.querySelectorAll<HTMLInputElement>("[required]");
     requiredFields.forEach((input) => {
       input.addEventListener("input", () => {
         const field = input.closest(".field");
