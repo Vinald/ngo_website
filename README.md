@@ -58,9 +58,9 @@ public/assets/images/     Placeholder photography
 ## What's placeholder
 
 No real project photography exists yet, so every photo slot in
-`assets/images/` is a generic stock photo standing in for real project work.
-The four case-study pages (`project-platform.html`, `project-mobile-app.html`,
-`project-automation.html`, `project-iot.html`) describe plausible, representative
+`public/assets/images/` is a generic stock photo standing in for real project work.
+The four case-study pages (`project-platform.astro`, `project-mobile-app.astro`,
+`project-automation.astro`, `project-iot.astro`) describe plausible, representative
 projects rather than real client work, since no real case studies have been
 written up yet. Swap in real photography and real project write-ups as they
 become available. The stats shown across the site (projects shipped, years of
@@ -72,5 +72,5 @@ yet.
 ## Known caveats
 
 - Mobile layout (the hamburger nav, off-canvas menu, stacked grids) is
-  defined in `css/components.css` media queries; test it in a real browser at
-  a narrow width before relying on it.
+  defined in `src/styles/components.css` media queries; test it in a real
+  browser at a narrow width before relying on it.
